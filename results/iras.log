@@ -1,0 +1,141 @@
+2026-04-13 15:17:42,711  iras.main                       INFO      QUICK mode: reduced episode counts
+2026-04-13 15:17:42,711  experiments.baseline_experiment  INFO      === BASELINE EXPERIMENT  (n=200) ===
+2026-04-13 15:17:42,926  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:17:51,796  iras.main                       INFO      QUICK mode: reduced episode counts
+2026-04-13 15:17:51,797  experiments.baseline_experiment  INFO      === BASELINE EXPERIMENT  (n=200) ===
+2026-04-13 15:17:51,814  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:17:51,866  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-13 15:17:52,653  experiments.baseline_experiment  INFO      Baseline ep  100  F1=0.095  reward=1.359  quality=0.189
+2026-04-13 15:17:53,515  experiments.baseline_experiment  INFO      Baseline ep  200  F1=0.096  reward=1.346  quality=0.194
+2026-04-13 15:17:53,515  experiments.baseline_experiment  INFO      Baseline FINAL  F1=0.095±0.031  reward=1.352±0.350  success=0.0%
+2026-04-13 15:18:16,935  iras.main                       INFO      QUICK mode: reduced episode counts
+2026-04-13 15:18:16,936  experiments.rl_experiment       INFO      === RL EXPERIMENT  (train=300  eval_freq=50) ===
+2026-04-13 15:18:16,955  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:18:17,006  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-13 15:18:28,118  iras.main                       INFO      QUICK mode: reduced episode counts
+2026-04-13 15:18:28,126  experiments.rl_experiment       INFO      === RL EXPERIMENT  (train=300  eval_freq=50) ===
+2026-04-13 15:18:28,184  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:18:28,336  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-13 15:18:30,408  experiments.rl_experiment       INFO      Train ep   50 | ε=0.861  F1=0.134  reward=0.705  quality=0.541  success=0.0%
+2026-04-13 15:18:30,414  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_50/dqn.pt
+2026-04-13 15:18:30,415  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_50/ppo.pt
+2026-04-13 15:18:31,127  experiments.rl_experiment       INFO      Train ep  100 | ε=0.740  F1=0.129  reward=0.737  quality=0.527  success=0.0%
+2026-04-13 15:18:31,130  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_100/dqn.pt
+2026-04-13 15:18:31,131  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_100/ppo.pt
+2026-04-13 15:18:31,810  experiments.rl_experiment       INFO      Train ep  150 | ε=0.637  F1=0.127  reward=0.653  quality=0.553  success=0.0%
+2026-04-13 15:18:31,813  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_150/dqn.pt
+2026-04-13 15:18:31,814  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_150/ppo.pt
+2026-04-13 15:18:32,501  experiments.rl_experiment       INFO      Train ep  200 | ε=0.548  F1=0.121  reward=0.756  quality=0.561  success=3.3%
+2026-04-13 15:18:32,504  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_200/dqn.pt
+2026-04-13 15:18:32,505  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_200/ppo.pt
+2026-04-13 15:18:33,190  experiments.rl_experiment       INFO      Train ep  250 | ε=0.472  F1=0.112  reward=0.815  quality=0.568  success=3.3%
+2026-04-13 15:18:33,193  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_250/dqn.pt
+2026-04-13 15:18:33,194  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_250/ppo.pt
+2026-04-13 15:18:33,891  experiments.rl_experiment       INFO      Train ep  300 | ε=0.406  F1=0.135  reward=0.799  quality=0.563  success=0.0%
+2026-04-13 15:18:33,894  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_300/dqn.pt
+2026-04-13 15:18:33,896  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_300/ppo.pt
+2026-04-13 15:18:33,896  experiments.rl_experiment       INFO      RL FINAL  F1=0.126±0.063  reward=0.744±0.407  success=1.1%
+2026-04-13 15:19:41,819  iras.main                       INFO      QUICK mode: reduced episode counts
+2026-04-13 15:19:41,820  experiments.baseline_experiment  INFO      === BASELINE EXPERIMENT  (n=200) ===
+2026-04-13 15:19:41,837  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:19:41,889  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-13 15:19:42,668  experiments.baseline_experiment  INFO      Baseline ep  100  F1=0.095  reward=1.359  quality=0.189
+2026-04-13 15:19:43,454  experiments.baseline_experiment  INFO      Baseline ep  200  F1=0.096  reward=1.346  quality=0.194
+2026-04-13 15:19:43,454  experiments.baseline_experiment  INFO      Baseline FINAL  F1=0.095±0.031  reward=1.352±0.350  success=0.0%
+2026-04-13 15:19:43,456  experiments.rl_experiment       INFO      === RL EXPERIMENT  (train=300  eval_freq=50) ===
+2026-04-13 15:19:43,457  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:19:43,507  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-13 15:19:44,745  experiments.rl_experiment       INFO      Train ep   50 | ε=0.861  F1=0.134  reward=0.705  quality=0.541  success=0.0%
+2026-04-13 15:19:44,749  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_50/dqn.pt
+2026-04-13 15:19:44,750  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_50/ppo.pt
+2026-04-13 15:19:45,405  experiments.rl_experiment       INFO      Train ep  100 | ε=0.740  F1=0.129  reward=0.737  quality=0.527  success=0.0%
+2026-04-13 15:19:45,408  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_100/dqn.pt
+2026-04-13 15:19:45,409  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_100/ppo.pt
+2026-04-13 15:19:46,075  experiments.rl_experiment       INFO      Train ep  150 | ε=0.637  F1=0.127  reward=0.653  quality=0.553  success=0.0%
+2026-04-13 15:19:46,078  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_150/dqn.pt
+2026-04-13 15:19:46,080  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_150/ppo.pt
+2026-04-13 15:19:46,765  experiments.rl_experiment       INFO      Train ep  200 | ε=0.548  F1=0.121  reward=0.756  quality=0.561  success=3.3%
+2026-04-13 15:19:46,768  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_200/dqn.pt
+2026-04-13 15:19:46,769  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_200/ppo.pt
+2026-04-13 15:19:47,453  experiments.rl_experiment       INFO      Train ep  250 | ε=0.472  F1=0.112  reward=0.815  quality=0.568  success=3.3%
+2026-04-13 15:19:47,456  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_250/dqn.pt
+2026-04-13 15:19:47,457  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_250/ppo.pt
+2026-04-13 15:19:48,145  experiments.rl_experiment       INFO      Train ep  300 | ε=0.406  F1=0.135  reward=0.799  quality=0.563  success=0.0%
+2026-04-13 15:19:48,148  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_300/dqn.pt
+2026-04-13 15:19:48,149  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_300/ppo.pt
+2026-04-13 15:19:48,149  experiments.rl_experiment       INFO      RL FINAL  F1=0.126±0.063  reward=0.744±0.407  success=1.1%
+2026-04-13 15:19:48,154  experiments.ablation_experiment  INFO      === ABLATION: DQN-only  (n=300) ===
+2026-04-13 15:19:48,154  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:19:48,205  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-13 15:19:58,988  iras.main                       INFO      QUICK mode: reduced episode counts
+2026-04-13 15:19:58,991  experiments.baseline_experiment  INFO      === BASELINE EXPERIMENT  (n=200) ===
+2026-04-13 15:19:59,008  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:19:59,060  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-13 15:19:59,841  experiments.baseline_experiment  INFO      Baseline ep  100  F1=0.095  reward=1.359  quality=0.189
+2026-04-13 15:20:00,618  experiments.baseline_experiment  INFO      Baseline ep  200  F1=0.096  reward=1.346  quality=0.194
+2026-04-13 15:20:00,619  experiments.baseline_experiment  INFO      Baseline FINAL  F1=0.095±0.031  reward=1.352±0.350  success=0.0%
+2026-04-13 15:20:00,621  experiments.rl_experiment       INFO      === RL EXPERIMENT  (train=300  eval_freq=50) ===
+2026-04-13 15:20:00,621  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:20:00,671  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-13 15:20:01,875  experiments.rl_experiment       INFO      Train ep   50 | ε=0.861  F1=0.134  reward=0.705  quality=0.541  success=0.0%
+2026-04-13 15:20:01,878  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_50/dqn.pt
+2026-04-13 15:20:01,879  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_50/ppo.pt
+2026-04-13 15:20:02,525  experiments.rl_experiment       INFO      Train ep  100 | ε=0.740  F1=0.129  reward=0.737  quality=0.527  success=0.0%
+2026-04-13 15:20:02,527  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_100/dqn.pt
+2026-04-13 15:20:02,528  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_100/ppo.pt
+2026-04-13 15:20:03,194  experiments.rl_experiment       INFO      Train ep  150 | ε=0.637  F1=0.127  reward=0.653  quality=0.553  success=0.0%
+2026-04-13 15:20:03,196  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_150/dqn.pt
+2026-04-13 15:20:03,197  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_150/ppo.pt
+2026-04-13 15:20:03,875  experiments.rl_experiment       INFO      Train ep  200 | ε=0.548  F1=0.121  reward=0.756  quality=0.561  success=3.3%
+2026-04-13 15:20:03,877  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_200/dqn.pt
+2026-04-13 15:20:03,878  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_200/ppo.pt
+2026-04-13 15:20:04,562  experiments.rl_experiment       INFO      Train ep  250 | ε=0.472  F1=0.112  reward=0.815  quality=0.568  success=3.3%
+2026-04-13 15:20:04,564  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_250/dqn.pt
+2026-04-13 15:20:04,565  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_250/ppo.pt
+2026-04-13 15:20:05,271  experiments.rl_experiment       INFO      Train ep  300 | ε=0.406  F1=0.135  reward=0.799  quality=0.563  success=0.0%
+2026-04-13 15:20:05,273  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_300/dqn.pt
+2026-04-13 15:20:05,274  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_300/ppo.pt
+2026-04-13 15:20:05,274  experiments.rl_experiment       INFO      RL FINAL  F1=0.126±0.063  reward=0.744±0.407  success=1.1%
+2026-04-13 15:20:05,278  experiments.ablation_experiment  INFO      === ABLATION: DQN-only  (n=300) ===
+2026-04-13 15:20:05,278  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:20:05,328  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-13 15:20:07,764  experiments.ablation_experiment  INFO      === ABLATION: PPO-only  (n=300) ===
+2026-04-13 15:20:07,765  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:20:07,816  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-13 15:20:10,235  iras.main                       INFO      Comparison table saved to results/comparison_table.txt
+2026-04-13 15:37:41,459  iras.main                       INFO      QUICK mode: reduced episode counts
+2026-04-13 15:37:41,459  experiments.baseline_experiment  INFO      === BASELINE EXPERIMENT  (n=200) ===
+2026-04-13 15:37:41,486  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:37:41,541  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3313
+2026-04-13 15:37:42,310  experiments.baseline_experiment  INFO      Baseline ep  100  F1=0.107  reward=1.383  quality=0.221
+2026-04-13 15:37:43,074  experiments.baseline_experiment  INFO      Baseline ep  200  F1=0.102  reward=1.331  quality=0.211
+2026-04-13 15:37:43,075  experiments.baseline_experiment  INFO      Baseline FINAL  F1=0.104±0.031  reward=1.357±0.345  success=0.0%
+2026-04-13 15:37:43,078  experiments.rl_experiment       INFO      === RL EXPERIMENT  (train=300  eval_freq=50) ===
+2026-04-13 15:37:43,078  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:37:43,129  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3313
+2026-04-13 15:37:44,480  experiments.rl_experiment       INFO      Train ep   50 | ε=0.861  F1=0.127  reward=0.681  quality=0.526  success=0.0%
+2026-04-13 15:37:44,485  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_50/dqn.pt
+2026-04-13 15:37:44,486  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_50/ppo.pt
+2026-04-13 15:37:45,046  experiments.rl_experiment       INFO      Train ep  100 | ε=0.740  F1=0.131  reward=0.488  quality=0.527  success=0.0%
+2026-04-13 15:37:45,049  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_100/dqn.pt
+2026-04-13 15:37:45,050  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_100/ppo.pt
+2026-04-13 15:37:45,615  experiments.rl_experiment       INFO      Train ep  150 | ε=0.637  F1=0.132  reward=0.538  quality=0.528  success=0.0%
+2026-04-13 15:37:45,618  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_150/dqn.pt
+2026-04-13 15:37:45,618  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_150/ppo.pt
+2026-04-13 15:37:46,139  experiments.rl_experiment       INFO      Train ep  200 | ε=0.548  F1=0.125  reward=0.421  quality=0.520  success=0.0%
+2026-04-13 15:37:46,142  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_200/dqn.pt
+2026-04-13 15:37:46,143  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_200/ppo.pt
+2026-04-13 15:37:46,690  experiments.rl_experiment       INFO      Train ep  250 | ε=0.472  F1=0.140  reward=0.648  quality=0.522  success=0.0%
+2026-04-13 15:37:46,693  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_250/dqn.pt
+2026-04-13 15:37:46,694  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_250/ppo.pt
+2026-04-13 15:37:47,203  experiments.rl_experiment       INFO      Train ep  300 | ε=0.406  F1=0.141  reward=0.506  quality=0.518  success=0.0%
+2026-04-13 15:37:47,206  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_300/dqn.pt
+2026-04-13 15:37:47,207  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_300/ppo.pt
+2026-04-13 15:37:47,207  experiments.rl_experiment       INFO      RL FINAL  F1=0.133±0.057  reward=0.547±0.261  success=0.0%
+2026-04-13 15:37:47,211  experiments.ablation_experiment  INFO      === ABLATION: DQN-only  (n=300) ===
+2026-04-13 15:37:47,211  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:37:47,263  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3313
+2026-04-13 15:37:49,370  experiments.ablation_experiment  INFO      === ABLATION: PPO-only  (n=300) ===
+2026-04-13 15:37:49,370  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-13 15:37:49,422  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3313
+2026-04-13 15:37:52,084  iras.main                       INFO      Comparison table saved to results/comparison_table.txt
