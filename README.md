@@ -6,6 +6,8 @@ A production-quality multi-agent research assistant where a **Double-DQN** learn
 optimal tool selection and a **PPO actor-critic** learns task routing — both
 improving measurably through experience.
 
+Demo: https://youtu.be/d4cDBvj4uDM
+
 ---
 
 ## Project Overview

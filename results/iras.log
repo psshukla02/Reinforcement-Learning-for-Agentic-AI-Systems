@@ -139,3 +139,117 @@
 2026-04-13 15:37:49,370  environment.corpus              INFO      Building synthetic corpus (500 papers)…
 2026-04-13 15:37:49,422  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3313
 2026-04-13 15:37:52,084  iras.main                       INFO      Comparison table saved to results/comparison_table.txt
+2026-04-19 19:59:51,637  iras.main                       INFO      QUICK mode: reduced episode counts
+2026-04-19 19:59:51,637  experiments.baseline_experiment  INFO      === BASELINE EXPERIMENT  (n=200) ===
+2026-04-19 19:59:51,696  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-19 19:59:51,750  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-19 19:59:52,543  experiments.baseline_experiment  INFO      Baseline ep  100  F1=0.095  reward=1.359  quality=0.189
+2026-04-19 19:59:53,338  experiments.baseline_experiment  INFO      Baseline ep  200  F1=0.096  reward=1.346  quality=0.194
+2026-04-19 19:59:53,338  experiments.baseline_experiment  INFO      Baseline FINAL  F1=0.095±0.031  reward=1.352±0.350  success=0.0%
+2026-04-19 20:00:23,841  iras.main                       INFO      QUICK mode: reduced episode counts
+2026-04-19 20:00:23,842  experiments.rl_experiment       INFO      === RL EXPERIMENT  (train=300  eval_freq=50) ===
+2026-04-19 20:00:23,860  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-19 20:00:23,913  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-19 20:00:25,455  experiments.rl_experiment       INFO      Train ep   50 | ε=0.861  F1=0.134  reward=0.705  quality=0.541  success=0.0%
+2026-04-19 20:00:25,461  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_50/dqn.pt
+2026-04-19 20:00:25,462  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_50/ppo.pt
+2026-04-19 20:00:26,105  experiments.rl_experiment       INFO      Train ep  100 | ε=0.740  F1=0.129  reward=0.737  quality=0.527  success=0.0%
+2026-04-19 20:00:26,108  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_100/dqn.pt
+2026-04-19 20:00:26,111  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_100/ppo.pt
+2026-04-19 20:00:26,770  experiments.rl_experiment       INFO      Train ep  150 | ε=0.637  F1=0.127  reward=0.653  quality=0.553  success=0.0%
+2026-04-19 20:00:26,773  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_150/dqn.pt
+2026-04-19 20:00:26,774  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_150/ppo.pt
+2026-04-19 20:00:27,463  experiments.rl_experiment       INFO      Train ep  200 | ε=0.548  F1=0.121  reward=0.756  quality=0.561  success=3.3%
+2026-04-19 20:00:27,466  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_200/dqn.pt
+2026-04-19 20:00:27,467  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_200/ppo.pt
+2026-04-19 20:00:28,130  experiments.rl_experiment       INFO      Train ep  250 | ε=0.472  F1=0.112  reward=0.815  quality=0.568  success=3.3%
+2026-04-19 20:00:28,133  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_250/dqn.pt
+2026-04-19 20:00:28,135  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_250/ppo.pt
+2026-04-19 20:00:28,805  experiments.rl_experiment       INFO      Train ep  300 | ε=0.406  F1=0.135  reward=0.799  quality=0.563  success=0.0%
+2026-04-19 20:00:28,808  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_300/dqn.pt
+2026-04-19 20:00:28,809  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_300/ppo.pt
+2026-04-19 20:00:28,809  experiments.rl_experiment       INFO      RL FINAL  F1=0.126±0.063  reward=0.744±0.407  success=1.1%
+2026-04-19 20:16:18,342  experiments.baseline_experiment  INFO      === BASELINE EXPERIMENT  (n=500) ===
+2026-04-19 20:16:18,369  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-19 20:16:18,424  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-19 20:16:19,194  experiments.baseline_experiment  INFO      Baseline ep  100  F1=0.095  reward=1.359  quality=0.189
+2026-04-19 20:16:19,962  experiments.baseline_experiment  INFO      Baseline ep  200  F1=0.096  reward=1.346  quality=0.194
+2026-04-19 20:16:20,731  experiments.baseline_experiment  INFO      Baseline ep  300  F1=0.095  reward=1.333  quality=0.189
+2026-04-19 20:16:21,502  experiments.baseline_experiment  INFO      Baseline ep  400  F1=0.098  reward=1.379  quality=0.200
+2026-04-19 20:16:22,287  experiments.baseline_experiment  INFO      Baseline ep  500  F1=0.098  reward=1.399  quality=0.200
+2026-04-19 20:16:22,288  experiments.baseline_experiment  INFO      Baseline FINAL  F1=0.096±0.031  reward=1.363±0.360  success=0.0%
+2026-04-19 20:16:22,291  experiments.rl_experiment       INFO      === RL EXPERIMENT  (train=2000  eval_freq=100) ===
+2026-04-19 20:16:22,291  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-19 20:16:22,342  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-19 20:16:24,764  experiments.rl_experiment       INFO      Train ep  100 | ε=0.740  F1=0.122  reward=0.754  quality=0.551  success=0.0%
+2026-04-19 20:16:24,770  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_100/dqn.pt
+2026-04-19 20:16:24,771  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_100/ppo.pt
+2026-04-19 20:16:26,476  experiments.rl_experiment       INFO      Train ep  200 | ε=0.548  F1=0.115  reward=0.819  quality=0.571  success=1.0%
+2026-04-19 20:16:26,478  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_200/dqn.pt
+2026-04-19 20:16:26,479  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_200/ppo.pt
+2026-04-19 20:16:28,186  experiments.rl_experiment       INFO      Train ep  300 | ε=0.406  F1=0.121  reward=0.781  quality=0.557  success=0.0%
+2026-04-19 20:16:28,189  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_300/dqn.pt
+2026-04-19 20:16:28,190  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_300/ppo.pt
+2026-04-19 20:16:29,860  experiments.rl_experiment       INFO      Train ep  400 | ε=0.301  F1=0.121  reward=0.781  quality=0.558  success=0.0%
+2026-04-19 20:16:29,864  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_400/dqn.pt
+2026-04-19 20:16:29,865  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_400/ppo.pt
+2026-04-19 20:16:31,594  experiments.rl_experiment       INFO      Train ep  500 | ε=0.223  F1=0.126  reward=0.831  quality=0.561  success=0.0%
+2026-04-19 20:16:31,597  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_500/dqn.pt
+2026-04-19 20:16:31,601  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_500/ppo.pt
+2026-04-19 20:16:33,479  experiments.rl_experiment       INFO      Train ep  600 | ε=0.165  F1=0.129  reward=0.837  quality=0.572  success=0.0%
+2026-04-19 20:16:33,483  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_600/dqn.pt
+2026-04-19 20:16:33,485  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_600/ppo.pt
+2026-04-19 20:16:35,186  experiments.rl_experiment       INFO      Train ep  700 | ε=0.122  F1=0.116  reward=0.757  quality=0.583  success=0.0%
+2026-04-19 20:16:35,189  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_700/dqn.pt
+2026-04-19 20:16:35,192  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_700/ppo.pt
+2026-04-19 20:16:36,939  experiments.rl_experiment       INFO      Train ep  800 | ε=0.090  F1=0.114  reward=0.784  quality=0.592  success=1.0%
+2026-04-19 20:16:36,943  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_800/dqn.pt
+2026-04-19 20:16:36,946  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_800/ppo.pt
+2026-04-19 20:16:38,709  experiments.rl_experiment       INFO      Train ep  900 | ε=0.067  F1=0.123  reward=0.759  quality=0.591  success=1.0%
+2026-04-19 20:16:38,713  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_900/dqn.pt
+2026-04-19 20:16:38,715  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_900/ppo.pt
+2026-04-19 20:16:42,939  experiments.rl_experiment       INFO      Train ep 1000 | ε=0.050  F1=0.091  reward=2.013  quality=0.627  success=0.0%
+2026-04-19 20:16:42,953  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_1000/dqn.pt
+2026-04-19 20:16:42,957  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_1000/ppo.pt
+2026-04-19 20:16:48,043  experiments.rl_experiment       INFO      Train ep 1100 | ε=0.050  F1=0.091  reward=2.190  quality=0.629  success=0.0%
+2026-04-19 20:16:48,049  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_1100/dqn.pt
+2026-04-19 20:16:48,052  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_1100/ppo.pt
+2026-04-19 20:16:52,911  experiments.rl_experiment       INFO      Train ep 1200 | ε=0.050  F1=0.094  reward=2.196  quality=0.623  success=0.0%
+2026-04-19 20:16:52,916  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_1200/dqn.pt
+2026-04-19 20:16:52,919  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_1200/ppo.pt
+2026-04-19 20:16:57,801  experiments.rl_experiment       INFO      Train ep 1300 | ε=0.050  F1=0.098  reward=2.155  quality=0.625  success=1.0%
+2026-04-19 20:16:57,807  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_1300/dqn.pt
+2026-04-19 20:16:57,809  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_1300/ppo.pt
+2026-04-19 20:17:02,654  experiments.rl_experiment       INFO      Train ep 1400 | ε=0.050  F1=0.090  reward=2.110  quality=0.628  success=0.0%
+2026-04-19 20:17:02,660  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_1400/dqn.pt
+2026-04-19 20:17:02,663  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_1400/ppo.pt
+2026-04-19 20:17:07,555  experiments.rl_experiment       INFO      Train ep 1500 | ε=0.050  F1=0.088  reward=2.031  quality=0.627  success=0.0%
+2026-04-19 20:17:07,561  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_1500/dqn.pt
+2026-04-19 20:17:07,563  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_1500/ppo.pt
+2026-04-19 20:17:12,515  experiments.rl_experiment       INFO      Train ep 1600 | ε=0.050  F1=0.096  reward=2.116  quality=0.626  success=0.0%
+2026-04-19 20:17:12,520  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_1600/dqn.pt
+2026-04-19 20:17:12,523  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_1600/ppo.pt
+2026-04-19 20:17:17,491  experiments.rl_experiment       INFO      Train ep 1700 | ε=0.050  F1=0.091  reward=2.197  quality=0.628  success=0.0%
+2026-04-19 20:17:17,496  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_1700/dqn.pt
+2026-04-19 20:17:17,498  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_1700/ppo.pt
+2026-04-19 20:17:22,542  experiments.rl_experiment       INFO      Train ep 1800 | ε=0.050  F1=0.096  reward=2.240  quality=0.626  success=1.0%
+2026-04-19 20:17:22,548  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_1800/dqn.pt
+2026-04-19 20:17:22,550  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_1800/ppo.pt
+2026-04-19 20:17:27,363  experiments.rl_experiment       INFO      Train ep 1900 | ε=0.050  F1=0.091  reward=2.078  quality=0.625  success=0.0%
+2026-04-19 20:17:27,369  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_1900/dqn.pt
+2026-04-19 20:17:27,372  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_1900/ppo.pt
+2026-04-19 20:17:32,304  experiments.rl_experiment       INFO      Train ep 2000 | ε=0.050  F1=0.086  reward=2.209  quality=0.626  success=0.0%
+2026-04-19 20:17:32,310  rl.dqn                          INFO      DQN checkpoint saved to checkpoints/ep_2000/dqn.pt
+2026-04-19 20:17:32,312  rl.ppo                          INFO      PPO checkpoint saved to checkpoints/ep_2000/ppo.pt
+2026-04-19 20:17:32,314  experiments.rl_experiment       INFO      RL FINAL  F1=0.105±0.047  reward=1.532±0.885  success=0.2%
+2026-04-19 20:17:32,329  experiments.ablation_experiment  INFO      === ABLATION: DQN-only  (n=1000) ===
+2026-04-19 20:17:32,329  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-19 20:17:32,381  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-19 20:17:35,588  experiments.ablation_experiment  INFO      DQN-only ep  400  F1=0.127  reward=0.834  ε=0.301
+2026-04-19 20:17:38,811  experiments.ablation_experiment  INFO      DQN-only ep  800  F1=0.124  reward=0.793  ε=0.090
+2026-04-19 20:17:41,894  experiments.ablation_experiment  INFO      === ABLATION: PPO-only  (n=1000) ===
+2026-04-19 20:17:41,895  environment.corpus              INFO      Building synthetic corpus (500 papers)…
+2026-04-19 20:17:41,946  environment.corpus              INFO      Corpus ready.  Papers: 500  Citations edges: 3188
+2026-04-19 20:17:45,116  experiments.ablation_experiment  INFO      PPO-only ep  400  F1=0.131  reward=0.829
+2026-04-19 20:17:48,366  experiments.ablation_experiment  INFO      PPO-only ep  800  F1=0.122  reward=0.883
+2026-04-19 20:17:49,954  iras.main                       INFO      Comparison table saved to results/comparison_table.txt
